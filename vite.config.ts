@@ -13,8 +13,7 @@ export default defineConfig({
   resolve: {
     alias: {
       // Alias @ to the src directory
-      '@': path.resolve('/Users/amosnunes/Downloads/Build Subscription Tracker App', './src'),
-    },
+      '@': path.resolve(__dirname, './src'),    },
   },
 
   // File types to support raw imports. Never add .css, .tsx, or .ts files to this.
